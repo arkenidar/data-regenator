@@ -1,0 +1,13 @@
+# OS noise
+.DS_Store
+Thumbs.db
+
+# editor
+*.swp
+*~
+
+# node
+node_modules/
+
+# python
+__pycache__/
